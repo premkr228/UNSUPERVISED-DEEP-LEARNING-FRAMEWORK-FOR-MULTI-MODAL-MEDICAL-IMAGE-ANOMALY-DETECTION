@@ -1,0 +1,2 @@
+# UNSUPERVISED-DEEP-LEARNING-FRAMEWORK-FOR-MULTI-MODAL-MEDICAL-IMAGE-ANOMALY-DETECTION
+Hybrid deep learning framework for brain MRI anomaly detection. Combines an unsupervised convolutional autoencoder (trained on healthy scans to flag structural deviations) with a supervised CNN classifier (glioma, meningioma, pituitary) and an interactive dashboard with residual heatmaps and tumor growth curves.
