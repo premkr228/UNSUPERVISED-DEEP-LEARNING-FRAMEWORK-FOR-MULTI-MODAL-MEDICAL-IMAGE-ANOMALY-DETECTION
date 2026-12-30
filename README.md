@@ -58,3 +58,5 @@ For confirmed anomalies, the engine runs two visual analytics routines in parall
 
 **8. Phase 4 — Single-Page Dashboard Compilation**
 In the final stage, the portal compiles and displays all findings simultaneously across three side-by-side columns: the Diagnostics Summary panel on the left (showing the green or red alert banner, Structural Abnormality Index, primary diagnosis, Prediction Reliability Rate, morphological staging, and risk index), the Residual Anomaly Map paired with a one-line clinical localization statement in the center, and the Growth Progression Curve line chart on the right.
+
+Dataset : https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
